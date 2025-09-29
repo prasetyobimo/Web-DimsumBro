@@ -1,0 +1,113 @@
+* {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #fff;
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+}
+.logo { font-weight: bold; color: #d97706; }
+.nav-links a {
+  margin: 0 0.75rem;
+  text-decoration: none;
+  color: #1e293b;
+}
+.nav-links a:hover { color: #d97706; }
+.menu-toggle { display: none; }
+
+.btn-primary {
+  padding: 0.5rem 1rem;
+  background: #d97706;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn-primary:hover { background: #b45309; }
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  padding: 2rem;
+  background: #fef3c7;
+  align-items: center;
+}
+
+.hero h1 { font-size: 2rem; }
+.highlight { color: #b45309; }
+.hero-img img { width: 20%; border-radius: 0.5rem;}
+
+.menu, .order, .contact {
+  padding: 2rem;
+  background: #fff;
+  margin-top: 1.5rem;
+}
+.menu-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 1rem;
+}
+.menu-item {
+  background: #fef9c3;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  text-align: center;
+}
+.menu-item img {
+  width: 100%;
+  border-radius: 0.5rem;
+}
+
+.menu-detail {
+  text-align: left;
+  padding-left: 1rem;
+  margin-top: 0.5rem;
+  color: #374151;
+}
+.menu-detail li {
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.order form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.order input, .order select {
+  padding: 0.5rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.4rem;
+}
+
+.contact a { color: #d97706; text-decoration: none; }
+.contact a:hover { text-decoration: underline; }
+
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #fef3c7;
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  .hero { grid-template-columns: 1fr; }
+  .nav-links { display: none; }
+  .menu-toggle { display: block; }
+}
